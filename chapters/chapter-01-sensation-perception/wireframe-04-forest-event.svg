@@ -18,7 +18,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#111}
 <text x="10" y="14" class="title">04. ЧТО ПРОИЗОШЛО В ЛЕСУ?</text>
 <text x="287" y="14" class="small" text-anchor="end">ЭСКИЗ КОМПОНОВКИ · A4 · АЛЬБОМ</text>
 <rect x="10" y="22" width="277" height="12" class="soft"/>
-<text x="14" y="29.5" class="small">ИНСТРУКЦИЯ: «Соедини описание с картинкой, которая ему соответствует».</text>
+<text x="14" y="29.5" class="small">ИНСТРУКЦИЯ: «Сопоставь описание с событием и запиши номер картинки».</text>
 
 <text x="10" y="43" class="label">ТРИ ИЗОБРАЖЕНИЯ СОБЫТИЙ</text>
 <rect x="10" y="48" width="87" height="82" class="box"/>
@@ -53,6 +53,6 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#111}
 <text x="204" y="163" class="small">короткий удар,</text>
 <text x="204" y="170" class="small">затем шорох</text>
 
-<text x="10" y="191" class="small">Соедини описания с событиями. Уровень I: одна подсказка и две картинки.</text>
-<text x="10" y="197" class="small">Уровень III: сначала показывается описание, изображения открываются после фиксации гипотезы.</text>
+<rect x="10" y="188" width="277" height="10" class="box"/>
+<text x="14" y="194.5" class="small">МОИ ОТВЕТЫ: А → № ____     Б → № ____     В → № ____</text>
 </svg>
