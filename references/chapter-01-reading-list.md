@@ -11,6 +11,12 @@
 5. Wagemans, J. et al. (2012). *A Century of Gestalt Psychology in Visual Perception: I. Perceptual Grouping and Figure-Ground Organization*. Psychological Bulletin. https://pubmed.ncbi.nlm.nih.gov/22845751/
 6. Spence, C. (2007). *Audiovisual multisensory integration*. https://pmc.ncbi.nlm.nih.gov/articles/PMC2749464/
 
+## Зрительный поиск, маскировка и неоднозначные фигуры
+
+7. Neider, M. B., & Zelinsky, G. J. (2006). *Searching for camouflaged targets: Effects of target-background similarity on visual search*. Vision Research, 46(14), 2217–2235. https://doi.org/10.1016/j.visres.2006.01.006
+8. Wolfe, J. M. (2020). *Visual Search: How Do We Find What We Are Looking For?* Annual Review of Vision Science, 6, 539–562. https://doi.org/10.1146/annurev-vision-091718-015048
+9. Intaitė, M., Noreika, V., Šoliūnas, A., & Falter, C. M. (2013). *Interaction of bottom-up and top-down processes in the perception of ambiguous figures*. Vision Research, 89, 24–31. https://doi.org/10.1016/j.visres.2013.06.011
+
 ## Вальдшнеп (*Scolopax rusticola*)
 
 7. Cunningham, S. J., Corfield, J. R., Iwaniuk, A. N., Castro, I., Alley, M. R., Birkhead, T. R., & Parsons, S. (2013). *The Anatomy of the Bill Tip of Kiwi and Associated Somatosensory Regions of the Brain: Comparisons with Shorebirds*. PLOS ONE, 8(11), e80036. https://doi.org/10.1371/journal.pone.0080036
@@ -27,6 +33,10 @@
 12. *Evolutionary and Biomechanical Basis of Drumming Behavior in Woodpeckers* (2021). Frontiers in Ecology and Evolution — https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2021.649146/full
 13. *Identification of European woodpecker species in audio recordings from their drumming rolls* (2016). Ecological Informatics, 35, 61–70. https://doi.org/10.1016/j.ecoinf.2016.08.006
 14. Audubon. *Ask Kenn: Can I Identify Woodpeckers by Their Drumming?* Spring 2026 — https://www.audubon.org/magazine/ask-kenn-can-i-identify-woodpeckers-by-their-drumming
+
+## Звуковое поведение дятлов
+
+14. Schuppe, E. R., Rutter, A. R., Roberts, T. J., & Fuxjager, M. J. (2021). *Evolutionary and Biomechanical Basis of Drumming Behavior in Woodpeckers*. Frontiers in Ecology and Evolution, 9. https://doi.org/10.3389/fevo.2021.649146
 
 ## Примечания по применению источников
 
