@@ -25,15 +25,15 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#111}
 
 <rect x="10" y="49" width="100" height="35" class="box"/>
 <text x="14" y="57" class="label">ОПИСАНИЕ А</text>
-<text x="14" y="65" class="small">короткий удар, затем</text><text x="14" y="71" class="small">шорох</text>
+<text x="14" y="65" class="small">короткий сухой</text><text x="14" y="71" class="small">треск</text>
 
 <rect x="10" y="93" width="100" height="35" class="box"/>
 <text x="14" y="101" class="label">ОПИСАНИЕ Б</text>
-<text x="14" y="109" class="small">быстрая ритмичная</text><text x="14" y="115" class="small">серия ударов</text>
+<text x="14" y="109" class="small">короткий удар, затем</text><text x="14" y="115" class="small">шорох</text>
 
 <rect x="10" y="137" width="100" height="35" class="box"/>
 <text x="14" y="145" class="label">ОПИСАНИЕ В</text>
-<text x="14" y="153" class="small">короткий сухой</text><text x="14" y="159" class="small">треск</text>
+<text x="14" y="153" class="small">быстрая ритмичная</text><text x="14" y="159" class="small">серия ударов</text>
 
 <rect x="127" y="49" width="160" height="35" class="box"/>
 <text x="131" y="57" class="label">СОБЫТИЕ 1</text>
