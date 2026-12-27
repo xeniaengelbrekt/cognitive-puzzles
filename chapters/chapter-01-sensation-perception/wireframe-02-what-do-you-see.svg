@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#111}
+.title{font-size:5.2px;font-weight:700;letter-spacing:.15px}
+.subtitle{font-size:3.1px}
+.label{font-size:3.2px;font-weight:700}
+.small{font-size:2.7px}
+.tiny{font-size:2.3px}
+.box{fill:#fff;stroke:#111;stroke-width:.55}
+.soft{fill:#f4f4f4;stroke:#111;stroke-width:.45}
+.dash{fill:none;stroke:#555;stroke-width:.45;stroke-dasharray:2 1.5}
+.line{fill:none;stroke:#111;stroke-width:.55}
+.guide{fill:none;stroke:#888;stroke-width:.35;stroke-dasharray:1.5 1.5}
+</style>
+<rect width="297" height="210" fill="#fff"/>
+<rect x="5" y="5" width="287" height="200" class="dash"/>
+<text x="10" y="14" class="title">02. ЧТО ТЫ ВИДИШЬ?</text>
+<text x="287" y="14" class="small" text-anchor="end">ЭСКИЗ КОМПОНОВКИ · A4 · АЛЬБОМ</text>
+<rect x="10" y="22" width="277" height="12" class="soft"/>
+<text x="14" y="29.5" class="small">ИНСТРУКЦИЯ: «Что ты увидел первым? Получится ли рассмотреть другой вариант?»</text>
+
+<rect x="10" y="41" width="82" height="129" class="box"/>
+<text x="14" y="49" class="label">I · ФИГУРА / ФОН</text>
+<rect x="15" y="54" width="72" height="82" class="dash"/>
+<path d="M51 61 C39 75 40 85 51 96 C62 85 63 75 51 61 M51 96 C39 108 39 119 51 129 M51 96 C63 108 63 119 51 129" fill="none" stroke="#111" stroke-width="1.2"/>
+<text x="51" y="143" text-anchor="middle" class="small">одна общая граница</text>
+<text x="51" y="149" text-anchor="middle" class="small">две организации фигуры</text>
+<text x="14" y="160" class="tiny">Нужно увидеть обе области.</text>
+
+<rect x="99" y="41" width="92" height="129" class="box"/>
+<text x="103" y="49" class="label">II · ДВЕ НЕОДНОЗНАЧНЫЕ ФОРМЫ</text>
+<rect x="104" y="55" width="39" height="80" class="dash"/>
+<text x="123.5" y="91" text-anchor="middle" class="label">ФОРМА А</text>
+<text x="123.5" y="98" text-anchor="middle" class="tiny">единый контур</text>
+<rect x="147" y="55" width="39" height="80" class="dash"/>
+<text x="166.5" y="91" text-anchor="middle" class="label">ФОРМА Б</text>
+<text x="166.5" y="98" text-anchor="middle" class="tiny">единый контур</text>
+<text x="145" y="145" text-anchor="middle" class="small">по две трактовки</text>
+<text x="145" y="151" text-anchor="middle" class="small">для каждой формы</text>
+<text x="103" y="160" class="tiny">Ответы не подписывать.</text>
+
+<rect x="198" y="41" width="89" height="129" class="box"/>
+<text x="202" y="49" class="label">III · ВЛИЯНИЕ КОНТЕКСТА</text>
+<rect x="203" y="55" width="38" height="80" class="dash"/>
+<rect x="244" y="55" width="38" height="80" class="dash"/>
+<path d="M214 94 C217 80 229 80 232 94 C229 108 217 108 214 94 Z" fill="none" stroke="#111" stroke-width="1.1"/>
+<path d="M255 94 C258 80 270 80 273 94 C270 108 258 108 255 94 Z" fill="none" stroke="#111" stroke-width="1.1"/>
+<text x="222" y="141" text-anchor="middle" class="tiny">контекст А</text>
+<text x="263" y="141" text-anchor="middle" class="tiny">контекст Б</text>
+<text x="244.5" y="151" text-anchor="middle" class="small">центр идентичен</text>
+<text x="202" y="160" class="tiny">Меняется только окружение.</text>
+
+<rect x="10" y="176" width="277" height="20" class="soft"/>
+<text x="14" y="184" class="label">МОИ НАБЛЮДЕНИЯ</text>
+<text x="14" y="191" class="small">Первый вариант: ____________________  Другой вариант: ____________________</text>
+<text x="10" y="202" class="tiny">Формы в этой схеме условные. Конкретные авторские контуры ещё предстоит разработать и проверить.</text>
+</svg>
