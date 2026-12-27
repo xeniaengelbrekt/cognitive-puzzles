@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 700 380">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#111}
+.head{font-size:17px;font-weight:700}.sub{font-size:11px}.label{font-size:12px;font-weight:700}.small{font-size:9px}
+.panel{fill:#fff;stroke:#111;stroke-width:1.1}.field{fill:#f1f1f1;stroke:#666;stroke-width:.7}
+.dark{fill:#222;stroke:#222;stroke-width:1}.detail{fill:none;stroke:#fff;stroke-width:1.2;opacity:.8}
+.note{fill:none;stroke:#555;stroke-width:.8;stroke-dasharray:3 2}
+</style>
+<rect width="700" height="380" fill="#fafafa"/>
+<text x="16" y="23" class="head">ГОЛОВОЛОМКА 02 · НОВЫЕ КАНДИДАТЫ ДЛЯ ФИГУРЫ / ФОНА · v0.2</text>
+<text x="16" y="40" class="sub">Асимметричные природные композиции; ни одна форма пока не утверждена.</text>
+
+<!-- Candidate A -->
+<rect x="14" y="54" width="326" height="280" rx="1" class="panel"/>
+<text x="25" y="72" class="label">A · ВЕТВЬ / ПТИЦА В ПРОСВЕТЕ</text>
+<text x="25" y="87" class="small">Тёмные формы образуют лесную структуру; светлый просвет имеет профиль птицы.</text>
+<rect x="25" y="96" width="304" height="198" class="field"/>
+<!-- canopy/branch at top -->
+<path class="dark" d="M25 112
+C58 96 91 99 122 111
+C149 121 171 128 198 119
+C224 110 247 103 274 108
+L329 120 L329 146
+C302 143 278 149 253 160
+C229 171 208 170 186 159
+L181 144 L161 145
+C164 132 157 122 146 120
+C134 117 126 130 116 144
+C85 147 61 160 43 180
+L25 190 Z"/>
+<!-- lower root/ground -->
+<path class="dark" d="M25 251
+C48 236 60 221 76 206
+C93 189 111 189 129 195
+C146 201 161 195 171 181
+C181 167 183 153 181 144
+L186 159
+C208 170 229 171 253 160
+C278 149 302 143 329 146
+L329 294 L25 294 Z"/>
+<!-- subtle branch detail away from key edge -->
+<path class="detail" d="M35 116 C72 104 92 110 121 123 M219 123 C245 115 270 117 303 131"/>
+<path class="detail" d="M39 267 C55 250 65 240 79 230 M278 171 C295 166 311 165 327 169"/>
+<text x="25" y="310" class="small">Проверить: воспринимается ли белая область как птица,</text>
+<text x="25" y="322" class="small">а общий тёмный силуэт — как ветка с корнями?</text>
+
+<!-- Candidate B -->
+<rect x="354" y="54" width="332" height="280" rx="1" class="panel"/>
+<text x="365" y="72" class="label">B · КОРНИ / ЛЯГУШКА В ПРОСВЕТЕ</text>
+<text x="365" y="87" class="small">Неровные корни ограничивают светлый силуэт с «головой» и задней ногой.</text>
+<rect x="365" y="96" width="310" height="198" class="field"/>
+<!-- upper ground/root mass -->
+<path class="dark" d="M365 96 L675 96 L675 130
+C652 127 639 134 626 146
+C615 157 607 169 594 176
+C580 184 566 180 556 173
+C547 166 543 154 540 144
+C530 146 520 156 513 168
+C502 186 489 191 477 181
+C466 172 461 156 457 143
+C446 149 438 161 430 174
+C420 188 408 186 398 174
+C386 159 382 138 365 132 Z"/>
+<!-- left lower root -->
+<path class="dark" d="M365 132
+C382 138 386 159 398 174
+C408 186 420 188 430 174
+C438 161 446 149 457 143
+C455 159 449 178 438 194
+C428 209 412 222 397 237
+C384 250 373 268 365 294 Z"/>
+<!-- right lower root and ground -->
+<path class="dark" d="M457 143
+C461 156 466 172 477 181
+C489 191 502 186 513 168
+C520 156 530 146 540 144
+C543 154 547 166 556 173
+C566 180 580 184 594 176
+C607 169 615 157 626 146
+C639 134 652 127 675 130
+L675 294 L365 294
+C373 268 384 250 397 237
+C412 222 428 209 438 194
+C449 178 455 159 457 143 Z"/>
+<!-- contour detail -->
+<path class="detail" d="M374 110 C390 119 394 140 402 155 M639 108 C628 118 618 133 612 147"/>
+<text x="365" y="310" class="small">Проверить: складывается ли просвет в профиль лягушки,</text>
+<text x="365" y="322" class="small">или остаётся абстрактной выемкой между корнями?</text>
+
+<text x="16" y="357" class="small">Внутренний макет: подписи не показывать участникам. Общие контуры должны поддерживать обе организации,</text>
+<text x="16" y="370" class="small">а не просто маскировать спрятанный силуэт. Если альтернативный образ требует объяснения — кандидат отклоняется.</text>
+</svg>
