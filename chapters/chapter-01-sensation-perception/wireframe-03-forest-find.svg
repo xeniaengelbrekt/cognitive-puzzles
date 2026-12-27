@@ -43,14 +43,20 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#111}
 <text x="212" y="104" class="label">Г</text><text x="247.5" y="118" text-anchor="middle" class="small">БЕРЕСТА</text>
 <text x="247.5" y="125" text-anchor="middle" class="tiny">тонкий фрагмент коры</text>
 
-<text x="10" y="148" class="label">ПОДСКАЗКИ — ОТ ОБЩЕГО К СПЕЦИФИЧЕСКОМУ</text>
-<rect x="10" y="153" width="66" height="34" class="soft"/>
-<rect x="80" y="153" width="66" height="34" class="soft"/>
-<rect x="150" y="153" width="66" height="34" class="soft"/>
-<rect x="220" y="153" width="67" height="34" class="soft"/>
-<text x="14" y="161" class="label">1 · ФОРМА</text><text x="14" y="168" class="tiny">вытянутая,</text><text x="14" y="174" class="tiny">сужается к концу</text>
-<text x="84" y="161" class="label">2 · ОСЬ</text><text x="84" y="168" class="tiny">центральная линия</text><text x="84" y="174" class="tiny">и боковые элементы</text>
-<text x="154" y="161" class="label">3 · ПОВЕРХНОСТЬ</text><text x="154" y="168" class="tiny">много элементов</text><text x="154" y="174" class="tiny">образуют опахало</text>
-<text x="224" y="161" class="label">4 · СТРОЕНИЕ</text><text x="224" y="168" class="tiny">бородки и</text><text x="224" y="174" class="tiny">бородочки</text>
+<text x="10" y="148" class="label">ПОСЛЕ КАЖДОЙ ПОДСКАЗКИ ОТМЕТЬ, КАКИЕ ВАРИАНТЫ ЕЩЁ ПОДХОДЯТ</text>
+<rect x="10" y="153" width="277" height="38" class="box"/>
+<rect x="10" y="153" width="277" height="7" class="soft"/>
+<path d="M50 153 V191 M109.25 153 V191 M168.5 153 V191 M227.75 153 V191 M10 160 H287 M10 167.75 H287 M10 175.5 H287 M10 183.25 H287" class="guide"/>
+<text x="14" y="158" class="tiny">ПОДСКАЗКА</text>
+<text x="79.5" y="158" text-anchor="middle" class="tiny">А · ПЕРО</text>
+<text x="138.8" y="158" text-anchor="middle" class="tiny">Б · ЛИСТ</text>
+<text x="198.1" y="158" text-anchor="middle" class="tiny">В · КРЫЛО</text>
+<text x="257.4" y="158" text-anchor="middle" class="tiny">Г · БЕРЕСТА</text>
+<text x="14" y="165.5" class="small">1</text>
+<text x="14" y="173.2" class="small">2</text>
+<text x="14" y="181" class="small">3</text>
+<text x="14" y="188.7" class="small">4</text>
+<circle cx="79.5" cy="163.8" r="1.7" class="line" fill="#fff"/><circle cx="138.8" cy="163.8" r="1.7" class="line" fill="#fff"/><circle cx="198.1" cy="163.8" r="1.7" class="line" fill="#fff"/><circle cx="257.4" cy="163.8" r="1.7" class="line" fill="#fff"/>\n<circle cx="79.5" cy="171.55" r="1.7" class="line" fill="#fff"/><circle cx="138.8" cy="171.55" r="1.7" class="line" fill="#fff"/><circle cx="198.1" cy="171.55" r="1.7" class="line" fill="#fff"/><circle cx="257.4" cy="171.55" r="1.7" class="line" fill="#fff"/>\n<circle cx="79.5" cy="179.3" r="1.7" class="line" fill="#fff"/><circle cx="138.8" cy="179.3" r="1.7" class="line" fill="#fff"/><circle cx="198.1" cy="179.3" r="1.7" class="line" fill="#fff"/><circle cx="257.4" cy="179.3" r="1.7" class="line" fill="#fff"/>\n<circle cx="79.5" cy="187.05" r="1.7" class="line" fill="#fff"/><circle cx="138.8" cy="187.05" r="1.7" class="line" fill="#fff"/><circle cx="198.1" cy="187.05" r="1.7" class="line" fill="#fff"/><circle cx="257.4" cy="187.05" r="1.7" class="line" fill="#fff"/>
+<text x="10" y="199" class="tiny">Уровень I: выбери карточку и назови признаки. Уровни II–III: используй таблицу после каждой подсказки.</text>
 <text x="10" y="196" class="tiny">Место для отметок вероятности / уверенности — отдельная строка или небольшая таблица в финальной вёрстке.</text>
 </svg>
