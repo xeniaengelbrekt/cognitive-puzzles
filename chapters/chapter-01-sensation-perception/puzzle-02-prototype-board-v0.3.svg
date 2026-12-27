@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 600 450">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#111}.h{font-size:15px;font-weight:700}.t{font-size:10px}.s{font-size:8.5px}.panel{fill:#fff;stroke:#111;stroke-width:1.2}.ink{fill:#222;stroke:#222}.line{fill:none;stroke:#222;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#222;stroke-width:1;stroke-linecap:round}.dash{fill:none;stroke:#666;stroke-width:.7;stroke-dasharray:3 2}
+</style>
+<defs>
+  <path id="canopyform" d="M0 0 C0 -16 13 -27 32 -27 C51 -27 64 -16 64 0 C49 -2 43 1 39 7 L36 29 L28 29 L25 7 C21 1 15 -2 0 0 Z"/>
+</defs>
+<rect width="600" height="450" fill="#fafafa"/>
+<text x="18" y="23" class="h">ГОЛОВОЛОМКА 02 · КОНТУРНЫЕ ПРОТОТИПЫ · v0.3</text>
+<text x="18" y="39" class="t">Внутренняя доска кандидатов; не является финальной страницей задания и не предназначена для оценки детей.</text>
+
+<rect x="15" y="52" width="278" height="176" class="panel"/>
+<text x="25" y="69" class="h">I · ФИГУРА / ФОН</text>
+<text x="25" y="83" class="t">A · просвет между ветвями</text>
+<rect x="28" y="91" width="252" height="108" fill="#eee"/>
+<path d="M28 103 C63 80 94 83 116 94 C132 102 140 113 150 126 L138 137 C126 123 113 112 98 106 C73 96 51 98 28 116 Z" fill="#222"/>
+<path d="M280 103 C245 80 214 83 192 94 C176 102 168 113 158 126 L170 137 C182 123 195 112 210 106 C235 96 257 98 280 116 Z" fill="#222"/>
+<path d="M28 183 C61 159 93 146 120 144 C133 143 142 149 150 160 L139 173 C130 163 121 161 108 165 C81 173 56 190 28 198 Z" fill="#222"/>
+<path d="M280 183 C247 159 215 146 188 144 C175 143 166 149 158 160 L169 173 C178 163 187 161 200 165 C227 173 252 190 280 198 Z" fill="#222"/>
+<path d="M36 103 Q25 90 35 87 Q47 90 48 102 M270 103 Q281 90 271 87 Q259 90 258 102 M40 181 Q29 169 35 162 Q47 163 53 176 M270 181 Q281 169 275 162 Q263 163 257 176" fill="#222"/>
+<text x="25" y="214" class="s">Проверка: просвет организуется как отдельная фигура на фоне ветвей?</text>
+
+<rect x="307" y="52" width="278" height="176" class="panel"/>
+<text x="317" y="69" class="h">II · ФОРМА A</text>
+<text x="317" y="83" class="t">Один контур и осевая структура</text>
+<rect x="320" y="91" width="252" height="108" fill="#fff"/>
+<path d="M350 168 C382 127 439 101 540 105 C508 151 447 183 350 168 Z" fill="#e6e6e6" stroke="#222" stroke-width="2"/>
+<path d="M350 168 C408 154 466 128 540 105" class="line"/>
+<path d="M378 158 L376 143 M397 151 L394 134 M418 143 L414 124 M441 135 L436 117 M465 127 L459 112 M490 119 L484 108 M510 113 L505 106" class="thin"/>
+<path d="M378 158 L390 166 M397 151 L411 162 M418 143 L435 155 M441 135 L460 147 M465 127 L486 138 M490 119 L512 128 M510 113 L530 116" class="thin"/>
+<text x="317" y="214" class="s">Проверка: одинаково ли правдоподобны две трактовки?</text>
+
+<rect x="15" y="240" width="278" height="188" class="panel"/>
+<text x="25" y="257" class="h">II · ФОРМА B</text>
+<text x="25" y="271" class="t">Купол и стержень</text>
+<rect x="28" y="279" width="252" height="116" fill="#fff"/>
+<use href="#canopyform" transform="translate(94 359) scale(2.35 2.15)" fill="#222"/>
+<text x="25" y="412" class="s">Проверка: видны ли два самостоятельных прочтения без контекста?</text>
+
+<rect x="307" y="240" width="278" height="188" class="panel"/>
+<text x="317" y="257" class="h">III · КОНТЕКСТ</text>
+<text x="317" y="271" class="t">Центральная форма повторена без изменений</text>
+<rect x="320" y="279" width="119" height="116" fill="#f2f2f2" stroke="#555"/>
+<rect x="448" y="279" width="124" height="116" fill="#f2f2f2" stroke="#555"/>
+<path d="M325 365 Q350 351 375 363 T435 360" class="thin"/>
+<path d="M335 356 Q331 347 337 341 Q345 346 342 355 M408 356 Q404 346 411 340 Q418 346 415 355" class="thin"/>
+<path d="M328 374 Q338 363 348 373 M420 374 Q429 363 437 372 M365 372 l4 -8 l4 8" class="thin"/>
+<path d="M454 294 Q470 286 486 294 M530 292 Q546 284 560 293" class="thin"/>
+<path d="M461 302 l-3 10 M482 300 l-3 10 M542 300 l-3 10 M560 302 l-3 10" class="thin"/>
+<path d="M456 375 Q493 365 530 375 T566 374" class="thin"/>
+<use href="#canopyform" transform="translate(346 351) scale(1.15 1.15)" fill="#222"/>
+<use href="#canopyform" transform="translate(474 351) scale(1.15 1.15)" fill="#222"/>
+<text x="379" y="388" class="s" text-anchor="middle">A</text>
+<text x="510" y="388" class="s" text-anchor="middle">B</text>
+<text x="317" y="412" class="s">Проверка: меняет ли окружение вероятное прочтение?</text>
+<text x="18" y="443" class="s">Все пары — рабочие гипотезы. Не объяснять задуманную интерпретацию участникам до фиксации первого ответа.</text>
+</svg>
