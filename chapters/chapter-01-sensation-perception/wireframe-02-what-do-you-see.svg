@@ -44,6 +44,8 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#111}
 <text x="202" y="49" class="label">III · ВЛИЯНИЕ КОНТЕКСТА</text>
 <rect x="203" y="55" width="38" height="80" class="dash"/>
 <rect x="244" y="55" width="38" height="80" class="dash"/>
+<path d="M206 67 Q214 60 220 70 M207 77 Q214 72 218 82 M225 62 Q231 67 236 61" fill="none" stroke="#777" stroke-width=".65"/>
+<path d="M247 65 Q258 69 262 59 M260 74 Q268 68 278 72 M247 82 Q254 78 258 85" fill="none" stroke="#777" stroke-width=".65"/>
 <path d="M214 94 C217 80 229 80 232 94 C229 108 217 108 214 94 Z" fill="none" stroke="#111" stroke-width="1.1"/>
 <path d="M255 94 C258 80 270 80 273 94 C270 108 258 108 255 94 Z" fill="none" stroke="#111" stroke-width="1.1"/>
 <text x="222" y="141" text-anchor="middle" class="tiny">контекст А</text>
