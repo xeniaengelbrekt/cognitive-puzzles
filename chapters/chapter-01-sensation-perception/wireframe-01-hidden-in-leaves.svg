@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#111}
+.title{font-size:5.2px;font-weight:700;letter-spacing:.15px}
+.subtitle{font-size:3.1px}
+.label{font-size:3.2px;font-weight:700}
+.small{font-size:2.7px}
+.tiny{font-size:2.3px}
+.box{fill:#fff;stroke:#111;stroke-width:.55}
+.soft{fill:#f4f4f4;stroke:#111;stroke-width:.45}
+.dash{fill:none;stroke:#555;stroke-width:.45;stroke-dasharray:2 1.5}
+.line{fill:none;stroke:#111;stroke-width:.55}
+.guide{fill:none;stroke:#888;stroke-width:.35;stroke-dasharray:1.5 1.5}
+</style>
+<rect x="0" y="0" width="297" height="210" fill="#fff"/>
+<rect x="5" y="5" width="287" height="200" class="dash"/>
+<text x="10" y="14" class="title">01. КТО СПРЯТАЛСЯ В ЛИСТВЕ?</text>
+<text x="287" y="14" class="small" text-anchor="end">ЭСКИЗ КОМПОНОВКИ · A4 · АЛЬБОМ</text>
+<text x="10" y="23" class="subtitle">Схема показана для уровня III: две версии одной сцены с разным освещением.</text>
+<rect x="10" y="29" width="277" height="12" class="soft"/>
+<text x="14" y="36.5" class="small">ИНСТРУКЦИЯ: «На какой картинке птицу легче заметить? Почему?»</text>
+
+<rect x="10" y="47" width="135" height="111" class="box"/>
+<rect x="10" y="47" width="135" height="9" class="soft"/>
+<text x="13" y="53" class="label">А · СЦЕНА С ОСВЕЩЕНИЕМ 1</text>
+<rect x="15" y="61" width="125" height="91" class="dash"/>
+<text x="77.5" y="99" text-anchor="middle" class="label">БУДУЩАЯ ИЛЛЮСТРАЦИЯ</text>
+<text x="77.5" y="105" text-anchor="middle" class="small">лесная подстилка + один вальдшнеп</text>
+<text x="77.5" y="111" text-anchor="middle" class="small">положение всех объектов фиксировано</text>
+
+<rect x="152" y="47" width="135" height="111" class="box"/>
+<rect x="152" y="47" width="135" height="9" class="soft"/>
+<text x="155" y="53" class="label">Б · ТА ЖЕ СЦЕНА, ДРУГОЙ СВЕТ</text>
+<rect x="157" y="61" width="125" height="91" class="dash"/>
+<text x="219.5" y="99" text-anchor="middle" class="label">КОПИЯ ИСХОДНОЙ СЦЕНЫ</text>
+<text x="219.5" y="105" text-anchor="middle" class="small">меняется только освещение</text>
+<text x="219.5" y="111" text-anchor="middle" class="small">без «луча-прожектора» на птицу</text>
+
+<rect x="10" y="164" width="277" height="16" class="box"/>
+<text x="14" y="170" class="label">СРАВНИ:</text>
+<text x="14" y="176" class="small">Где птица заметнее? Что именно помогло или помешало её обнаружить?</text>
+<rect x="10" y="185" width="277" height="12" class="dash"/>
+<text x="14" y="192.5" class="small">МЕСТО ДЛЯ ОТВЕТА / РИСУНКА РЕБЁНКА</text>
+<text x="10" y="202" class="tiny">Для уровней I–II: один широкий кадр вместо пары. I — птица более открыта; II — часть тела перекрыта листьями.</text>
+</svg>
