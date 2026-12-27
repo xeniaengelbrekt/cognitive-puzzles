@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 450 250">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#111}.h{font-size:12px;font-weight:bold}.s{font-size:8.5px}.p{fill:#fff;stroke:#111;stroke-width:1}.leaf{fill:#222;stroke:#222;stroke-width:1}</style>
+<rect width="450" height="250" fill="#fafafa"/>
+<text x="12" y="18" class="h">УРОВЕНЬ I · ВАРИАНТЫ ФИГУРЫ / ФОНА</text>
+<rect x="10" y="28" width="205" height="205" class="p"/>
+<text x="18" y="42" class="h">A · ветви и просвет</text>
+<rect x="18" y="49" width="189" height="145" fill="#eee"/>
+<path d="M18 77 C48 51 84 60 112 86 L126 99 L115 109 C91 88 58 76 18 98 Z" class="leaf"/>
+<path d="M207 77 C177 51 141 60 113 86 L99 99 L110 109 C134 88 167 76 207 98 Z" class="leaf"/>
+<path d="M18 167 C50 142 79 133 111 132 L123 145 C91 151 58 171 18 185 Z" class="leaf"/>
+<path d="M207 167 C175 142 146 133 114 132 L102 145 C134 151 167 171 207 185 Z" class="leaf"/>
+<text x="18" y="210" class="s">Внутренний просвет пока слабый:</text><text x="18" y="220" class="s">не проходит первичный отбор.</text>
+
+<rect x="230" y="28" width="210" height="205" class="p"/>
+<text x="238" y="42" class="h">B · четыре листа вокруг просвета</text>
+<rect x="238" y="49" width="194" height="145" fill="#eee"/>
+<path d="M247 66 C274 57 306 67 337 112 C309 99 278 87 247 66 Z" class="leaf"/>
+<path d="M423 66 C396 57 364 67 333 112 C361 99 392 87 423 66 Z" class="leaf"/>
+<path d="M247 177 C278 164 309 151 337 126 C306 177 274 187 247 177 Z" class="leaf"/>
+<path d="M423 177 C392 164 361 151 333 126 C364 177 396 187 423 177 Z" class="leaf"/>
+<path d="M247 66 Q260 95 279 119 M423 66 Q410 95 391 119 M247 177 Q260 150 279 128 M423 177 Q410 150 391 128" stroke="#222" stroke-width="2" fill="none"/>
+<text x="238" y="210" class="s">Просвет остаётся абстрактным:</text><text x="238" y="220" class="s">не проходит первичный отбор.</text>
+</svg>
