@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#111}
+.title{font-size:5.2px;font-weight:700;letter-spacing:.15px}
+.subtitle{font-size:3.1px}
+.label{font-size:3.2px;font-weight:700}
+.small{font-size:2.7px}
+.tiny{font-size:2.3px}
+.box{fill:#fff;stroke:#111;stroke-width:.55}
+.soft{fill:#f4f4f4;stroke:#111;stroke-width:.45}
+.dash{fill:none;stroke:#555;stroke-width:.45;stroke-dasharray:2 1.5}
+.line{fill:none;stroke:#111;stroke-width:.55}
+.guide{fill:none;stroke:#888;stroke-width:.35;stroke-dasharray:1.5 1.5}
+</style>
+<rect width="297" height="210" fill="#fff"/>
+<rect x="5" y="5" width="287" height="200" class="dash"/>
+<text x="10" y="14" class="title">04. ЧТО ПРОИЗОШЛО В ЛЕСУ?</text>
+<text x="287" y="14" class="small" text-anchor="end">ЭСКИЗ КОМПОНОВКИ · A4 · АЛЬБОМ</text>
+<rect x="10" y="22" width="277" height="12" class="soft"/>
+<text x="14" y="29.5" class="small">ИНСТРУКЦИЯ: «Соедини описание с картинкой, которая ему соответствует».</text>
+
+<text x="10" y="43" class="label">ОПИСАНИЯ СОБЫТИЙ</text>
+<text x="127" y="43" class="label">ИЛЛЮСТРАЦИИ</text>
+
+<rect x="10" y="49" width="100" height="35" class="box"/>
+<text x="14" y="57" class="label">ОПИСАНИЕ А</text>
+<text x="14" y="65" class="small">короткий удар, затем</text><text x="14" y="71" class="small">шорох</text>
+
+<rect x="10" y="93" width="100" height="35" class="box"/>
+<text x="14" y="101" class="label">ОПИСАНИЕ Б</text>
+<text x="14" y="109" class="small">быстрая ритмичная</text><text x="14" y="115" class="small">серия ударов</text>
+
+<rect x="10" y="137" width="100" height="35" class="box"/>
+<text x="14" y="145" class="label">ОПИСАНИЕ В</text>
+<text x="14" y="153" class="small">короткий сухой</text><text x="14" y="159" class="small">треск</text>
+
+<rect x="127" y="49" width="160" height="35" class="box"/>
+<text x="131" y="57" class="label">СОБЫТИЕ 1</text>
+<rect x="133" y="61" width="148" height="18" class="dash"/>
+<text x="207" y="72" text-anchor="middle" class="small">дятел у резонирующей поверхности дерева</text>
+
+<rect x="127" y="93" width="160" height="35" class="box"/>
+<text x="131" y="101" class="label">СОБЫТИЕ 2</text>
+<rect x="133" y="105" width="148" height="18" class="dash"/>
+<text x="207" y="116" text-anchor="middle" class="small">шишка падает на лесную подстилку</text>
+
+<rect x="127" y="137" width="160" height="35" class="box"/>
+<text x="131" y="145" class="label">СОБЫТИЕ 3</text>
+<rect x="133" y="149" width="148" height="18" class="dash"/>
+<text x="207" y="160" text-anchor="middle" class="small">сухая веточка надламывается</text>
+
+<path d="M110 66 C116 66 119 66 127 66 M110 110 C116 110 119 110 127 110 M110 154 C116 154 119 154 127 154" class="guide"/>
+<text x="10" y="185" class="small">Уровень I: одна подсказка + две картинки.</text>
+<text x="10" y="191" class="small">Уровень II: три описания + три картинки; порядок описаний перемешивается.</text>
+<text x="10" y="197" class="small">Уровень III: сначала карточка описания, иллюстрации открываются после фиксации гипотезы.</text>
+<text x="287" y="202" class="tiny" text-anchor="end">Схема: связки-подсказки не печатаются в чистовом листе.</text>
+</svg>
